@@ -55,7 +55,7 @@ const App = () => {
           setUserData([])
             setindex(index+1)
         }}
-        className= 'flex  bg-amber-400  active:scale-95 text-black rounded px-4 py-2  cursor-pointer gap-6 text-sm'>Next
+        className= 'flex  bg-amber-400  active:scale-95 text-black rounded px-4 py-3  cursor-pointer gap-6 text-sm'>Next
         </button>
       </div>
     </div>
